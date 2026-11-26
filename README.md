@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/images/i3dlab-logo.png" alt="I3D LAB Logo" width="180" />
+</p>
+
 # I 3D LAB (backend)
 
 [![Django](https://img.shields.io/badge/Django-3.2%2B-brightgreen)](https://www.djangoproject.com/)
@@ -7,7 +11,9 @@
 - [I 3D LAB (backend)](#i-3d-lab-backend)
   - [Table of Contents](#table-of-contents)
   - [Introduction](#introduction)
-  - [Tech Stack](#tech-stack)
+  - [Architecture & Tech Stack](#architecture--tech-stack)
+  - [API Documentation](#api-documentation)
+  - [3D Point Cloud Segmentation](#3d-point-cloud-segmentation)
   - [Installation](#installation)
     - [Prerequisites](#prerequisites)
     - [Steps](#steps)
@@ -16,14 +22,30 @@
 
 ## Introduction
 
-A 3d model configuration based on web.
+A web-based collaborative 3D model configuration and AI processing platform.
 
-## Tech Stack
+## Architecture & Tech Stack
 
 - **Framework:** Django 3.2+
 - **Programming Language:** Python 3.8+
 - **Database:** PostgreSQL
-- **Other Libraries/Tools:** Django Rest Framework, 
+- **Other Libraries/Tools:** Django REST Framework, Swagger/OpenAPI
+
+<p align="center">
+  <img src="docs/images/architecture-tech-stack.png" alt="I3D LAB Architecture & Tech Stack" width="760" />
+</p>
+
+## API Documentation
+
+<p align="center">
+  <img src="docs/images/swagger-api-docs.png" alt="Swagger API Documentation (Models Endpoints)" width="760" />
+</p>
+
+## 3D Point Cloud Segmentation
+
+<p align="center">
+  <img src="docs/images/point-cloud-segmentation.png" alt="3D Heart Point Cloud Segmentation" width="760" />
+</p>
 
 ## Installation
 
